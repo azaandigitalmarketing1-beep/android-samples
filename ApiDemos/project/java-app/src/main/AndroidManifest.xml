@@ -146,6 +146,10 @@ limitations under the License.
             android:exported="true"
             android:label="@string/marker_demo_label" />
         <activity
+            android:name=".MapInteractionsDemoActivity"
+            android:exported="true"
+            android:label="@string/map_interactions_demo_label" />
+        <activity
             android:name=".MarkerCloseInfoWindowOnRetapDemoActivity"
             android:exported="true"
             android:label="@string/marker_close_info_window_on_retap_demo_label" />
