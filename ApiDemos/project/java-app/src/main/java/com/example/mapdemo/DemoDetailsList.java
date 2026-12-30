@@ -104,6 +104,10 @@ public final class DemoDetailsList {
                 com.example.common_ui.R.string.marker_demo_description,
                 MarkerDemoActivity.class),
         new DemoDetails(
+                com.example.common_ui.R.string.map_interactions_demo_label,
+                com.example.common_ui.R.string.map_interactions_demo_description,
+                MapInteractionsDemoActivity.class),
+        new DemoDetails(
                 com.example.common_ui.R.string.marker_close_info_window_on_retap_demo_label,
                 com.example.common_ui.R.string.marker_close_info_window_on_retap_demo_description,
                 MarkerCloseInfoWindowOnRetapDemoActivity.class),

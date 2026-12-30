@@ -129,6 +129,11 @@ class DemoDetailsList {
                 MarkerDemoActivity::class.java,
             ),
             DemoDetails(
+                R.string.map_interactions_demo_label,
+                R.string.map_interactions_demo_description,
+                MapInteractionsDemoActivity::class.java,
+            ),
+            DemoDetails(
                 R.string.multi_map_demo_label,
                 R.string.multi_map_demo_description,
                 MultiMapDemoActivity::class.java,
